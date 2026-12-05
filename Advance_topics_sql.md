@@ -249,3 +249,8 @@ Partitions can't be avoided, so the real choice is between **CP** and **AP**:
 |---|---|---|
 | CP | Returns an error rather than wrong data |
 | AP | Always responds, data may be stale | 
+
+### References ### 
+- YouTube tutorials
+- w3 schools website
+- Chatgpt 
