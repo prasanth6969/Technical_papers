@@ -40,4 +40,8 @@
  - for i,j in dict.items(print both key & val)
 - copy dict = newdict = olddict.copy()
 
+## References ## 
+- w3 schools website ```https://www.w3schools.com/python/default.asp```
+  
+
 
