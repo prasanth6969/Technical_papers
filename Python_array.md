@@ -79,3 +79,6 @@
 | x not in list | Returns True if the value x is not in the list |
 | list1 + list2 | Joins two lists into a new list |
 | list * n | Repeats the list n times in a new list |
+
+## References ## 
+- w3 schools website ```https://www.w3schools.com/python/default.asp```
