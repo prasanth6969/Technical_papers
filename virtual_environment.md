@@ -20,5 +20,5 @@
 
 ## References ## 
 Python official documentation
-`https://docs.python.org/3/library/venv.html`
-w3 schools website
+```https://docs.python.org/3/library/venv.html```
+
