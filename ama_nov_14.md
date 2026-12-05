@@ -93,3 +93,7 @@ TABLE matches;
 
 It pairs every row of the first table with every row of the second (a Cartesian product).
 If A has 3 rows and B has 4, the result has 12 rows. There is no ON condition.
+
+## References ## 
+- chatgpt
+- Youtube
