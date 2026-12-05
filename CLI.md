@@ -86,6 +86,10 @@
 - ifconfig = interfaces , shows network interface and ip adresses
 - ssh = remote securely logs into another machine
 - xargs = turns piped input into arguments for another command
+
+  ## References ##
+  - chatgpt
+  - By document which provided in Repo
 - nano = terminal text editor(ctrl + o for saves , ctrl + X for exit)
 - | pipe = sends one command output as another command input
 - sed = it like find and replace syntax : sed 's/old/new' filename
