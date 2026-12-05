@@ -80,7 +80,7 @@ class Robot(Workable):          # only what it needs
  ```
 
 ## Dependency Inversion ##
-- Depend on genral idea rather than a specific thing like when you are in hungry just eat rice and dont care about from where it comes 
+- Depend on a general idea rather than a specific thing like when you are in hungry just eat rice and dont care about from where it comes 
 ```
 class Phone:
     def alert(self):
@@ -108,3 +108,7 @@ Person(Watch()).get_alert()   # Buzz buzz```
 | **L**iskov Substitution | Children can replace parents | "Does any child break when used as the parent?" |
 | **I**nterface Segregation | Small, focused blueprints | "Am I forcing a class to have methods it can't use?" |
 | **D**ependency Inversion | Pass things in, don't hard-code | "Is this class locked to one specific thing?" |
+
+## References ## 
+- YouTube tutorials ```https://youtu.be/fJNLo-wDGe8?si=FkLHYwYF6Gkf35i1```
+- Chatgpt
