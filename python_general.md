@@ -1,4 +1,4 @@
-### Python ###
+## Python ##
 
 - It is a popular intrepreter language which means runs line by line without compailing
 - It is widly used in several areas like web apks , Databases , AI , writing algo for complpex problems
@@ -6,14 +6,14 @@
 - multiline comments using '''
 - input input("type here :")
 
-# Variable #
+## Variable ##
 
 - variables are containers for storing data values.
 - **print()** - It is a inbuilt function to display content
 - **Global variable** - Varibles created out the function used anywhere in program
 - *global keyword* - in function use global keyord those variables acts as global
 
-# 8 DATA_TYPES #
+## DATA_TYPES ##
 
 - str = string
 - numeric = int float complex
@@ -24,7 +24,7 @@
 - binary = bytes bytearray memoryview
 - none type = NoneType
 
-# 7 OPERATORS #
+## OPERATORS ##
 
 - Arithmetic operaters
 - Assignment operators
@@ -35,7 +35,7 @@
 - Bitise operators
 - Ternary operators (?)
 
-# Operators precedence #
+## Operators precedence ##
 
 | Operator | Meaning |
 |----------|---------|
@@ -70,8 +70,11 @@
   - case 7:
     - print("Sunday")
 
-# LOOPS #
+## LOOPS ##
 
 - for loop = used when you know the number of iterations
 - while loop = used when you dont know the no. of iterations
 
+## References ## 
+- Youtube Tutorial ```https://youtube.com/playlist?list=PLsyeobzWxl7poL9JTVyndKe62ieoN-MZ3&si=6TeekCe6JNzYMQrx```
+- w3 schools website ```https://www.w3schools.com/python/default.asp```
