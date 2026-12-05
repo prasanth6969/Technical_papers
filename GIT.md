@@ -47,3 +47,11 @@ git has four stags :
 ---
 
 - git.gitignore = this is like a text file is used to say the git to ignore node and modules
+
+## References ## 
+- w3 schools website ```https://www.w3schools.com/git/default.asp```
+- chatgpt
+- Documents from Repo
+## References ## 
+- w3 schools website ```https://www.w3schools.com/git/default.asp```
+- Yout
