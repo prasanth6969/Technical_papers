@@ -84,3 +84,7 @@
 
 **Encoding**
 - **encode()** - converts the string to bytes using an encoding (default UTF-8). `"hi".encode()` → `b'hi'`
+
+## References ## 
+- Python official documentation.
+- W3 schools website ```https://www.w3schools.com/python/python_strings.asp```
