@@ -1,6 +1,6 @@
 # PIP #
 - **PIP** stands for **Python's Package Installer**
-- PIP It is a tool used to download and install third-party libraried from the "Python Package Index" (PyPI)
+- PIP is a tool used to download and install third-party libraries from the "Python Package Index" (PyPI)
 ## Working ## 
 - pip works in a few steps every time you run pip install.
 
@@ -11,7 +11,7 @@
 5. It handles dependencies. Packages often need other packages. For example, matplotlib needs numpy. pip reads the dependency list and repeats steps 2 to 4 for each one until everything needed is present.
 6. It copies the files into place. The package files go into the site-packages folder of the active Python. If a virtual environment is active, that folder is inside venv. Once the files are there, import matplotlib works.
 
-**To check pip version use this comand**
+**To check pip version use this command **
  - which pip (mac/linux)
  - where pip (windows)
 
@@ -30,3 +30,5 @@ pip install -r requirements.txt  # install everything from a list
 python -m pip install matplotlib
 
 ```
+## References ## 
+- Python PyPI official documentation ```https://pypi.org/project/pip/```
