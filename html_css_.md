@@ -230,3 +230,8 @@
 - `margin: 10px 20px 30px 40px` : top 10px, right 20px, bottom 30px, left 40px.
 - `margin-left: auto` : pushes the element to the right; `margin-right: auto` pushes it to the left.
 - `margin: 0 auto` : centres a block element horizontally (it needs a set `width`).
+
+## References ##
+- YouTube tutorials
+- W3 schools website ```https://www.w3schools.com/css/default.asp``` and ```https://www.w3schools.com/html/default.asp```
+- Chatgpt
