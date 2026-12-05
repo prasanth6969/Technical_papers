@@ -34,3 +34,7 @@ def calc_area(width, height):
  - **pycodestyle** reports PEP 8 violations.
  - **flake8** checks style and common errors together.
  - **black** rewrites your code into a PEP 8-compliant format automatically.
+
+## References ## 
+- Python offical documentation ```https://peps.python.org/pep-0008/```
+- chatgpt
