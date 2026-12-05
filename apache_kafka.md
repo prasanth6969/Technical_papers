@@ -61,7 +61,12 @@ Kafka is commonly used for:
 - Collecting logs from many servers
 
 **Strengths:** it is very fast, it grows easily by adding more machines, it keeps data safe, and many programs can read the same data.
-
 **Limits:** it is hard to learn at first, it takes effort to run well, and it is too large for small projects where a simple queue is enough.
+
+
+## References ## 
+- Wikipedia ```https://en.wikipedia.org/wiki/Apache_Kafka```
+- Apache Kafka official documentation.
+
 
 **Conclusion:** Kafka lets companies react to events as they happen instead of working in big daily batches. It is not right for every problem, but when there is a lot of data and many systems that need it, Kafka is one of the best choices today.
