@@ -171,3 +171,9 @@ SQL does not run a query in the order you write it. It runs in this order:
 - Because `SELECT` runs after `WHERE`, you can't use an alias from `SELECT` inside `WHERE`.
 - Because `ORDER BY` runs after `SELECT`, you can use an alias there.
 - `WHERE` can't use `SUM` or `COUNT`, because groups don't exist yet; use `HAVING`.
+
+## References ## 
+- Documents provided in Repo.
+- YouTube tutorials
+- W3 schools website ```https://www.w3schools.com/sql/```
+- chatgpt
