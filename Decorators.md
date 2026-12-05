@@ -99,3 +99,7 @@ user = {"name": name, "logged_in": status == "yes"}
 print(view_profile(user))
 
 ```
+
+## References ## 
+- Youtube video by Telusko ```https://youtu.be/vAFl6tvrxOo?si=N4glTkb2EfedIsAE```
+- Chatgpt
