@@ -10,10 +10,15 @@
 - So that we can run our different projects with out any conflicts 
 
 ## How to setup ? ##
-- For example if you are using python.
+- For example, if you are using python.
  - **Python -m venv venv** (This command inititalizes virtual environment to your folder)
  - **source venv/bin/activate** (This command used to activate ve)
  - Then install packages like pip install matplotlib etc..
  - **pip freeze > requirements.txt** (This cmd is used save all requirements for your project in a txt file) 
  - **deactivate** (After done your work you can deactivate the environments) 
  - Note : always remember when you open a project you should activate the virtual environmement again with the help of activate command.
+
+## References ## 
+Python official documentation
+`https://docs.python.org/3/library/venv.html`
+w3 schools website
