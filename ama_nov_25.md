@@ -54,3 +54,7 @@
 
 14. **What is a class in CSS?**
     * A CSS class is a reusable selector (prefixed with a dot, e.g., .box) used to apply the same styling rules to multiple HTML elements sharing that class attribute.
+
+## References ## 
+- chatgpt
+- Youtube
