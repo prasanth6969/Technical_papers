@@ -1,6 +1,6 @@
 ## ASynchronous JavaScript
 
-### 1.How JavaScript Executes Code
+### How JavaScript Executes Code
 
 - Javascript is single-threaded it can do only one thing at a time. Everything runs inside an Execution Context.
 
@@ -78,6 +78,69 @@ This shape is known as pyramid of doom.
 - call it only once (it might call it twice, so the user is charged twice),
 - call it with the right arguments,
 - call it at the right time.
+
+### Async / Await 
+- async and await are a cleaner way to write code that uses promises. They are built on top of promises, so the code looks like normal line-by-line code but still runs asynchronously.
+
+- we can use try/catch in this async/await way to catch errors.
+
+**Async**
+
+- putting async before a function makes it always returns a promise object.
+
+```
+async function getNumber() {
+  return 42;
+}
+
+getNumber().then(v => console.log(v));   // 42
+
+```
+
+**Await** 
+
+- await pauses the function until a promise settles, then gives you the result value directly. It can only be used inside an async function.
+
+```
+async function showOrder() {
+  const orderId = await createOrder(cart);   // waits here
+  console.log(orderId);
+}
+
+```
+
+### Differences: `.then` vs `async/await`
+
+| | `.then` | `async/await` |
+|---|---|---|
+| Style | Chain of callbacks | Looks like normal line-by-line code |
+| Getting the result | Inside the `.then` callback parameter | Directly in a variable: `const x = await ...` |
+| Error handling | `.catch()` | `try / catch` |
+| Cleanup | `.finally()` | `finally` block |
+| Passing values between steps | Must `return` from each `.then` | Just use the variables, since they are all in the same scope |
+| Readability | Gets long with many steps | Easier to read with many steps |
+| Parallel work | `Promise.all([...]).then(...)` | `await Promise.all([...])` |
+
+- The noticeable difference is when you want to access earlier results in .then method we need to return and nesting the callbacks but in async/await the variables all variables will stay in same scope.
+
+```
+// .then: orderId is out of scope in the last step
+createOrder(cart)
+  .then(orderId => makePayment(orderId))
+  .then(paymentInfo => {
+    // orderId is not available here
+  });
+
+``` 
+
+```
+// await: all variables stay in scope
+const orderId = await createOrder(cart);
+const paymentInfo = await makePayment(orderId);
+console.log(orderId, paymentInfo);   // both available
+
+```
+
 
 ## References 
 
