@@ -25,7 +25,7 @@ const add = (a, b) => a + b;
 ```javascript
 const calculator = {
   a: 10,
-  sum() {
+  sum: function() {
     console.log(this.a); // Outputs: 10
   }
 };
