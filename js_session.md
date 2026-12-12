@@ -43,6 +43,36 @@ const calculator = {
 calculator.sum();
 
 ```
+### The `arguments` difference
+```
+function regular() {
+  console.log(arguments);          // [1, 2, 3] (array-like)
+}
+regular(1, 2, 3);
+
+const arrow = () => {
+  console.log(arguments);          // ReferenceError (in a module or strict context)
+};
+
+const arrowFixed = (...args) => {
+  console.log(args);               // [1, 2, 3] (a real array)
+};
+arrowFixed(1, 2, 3);
+```
+
+### The `constructor` difference 
+```
+function Person(name) {
+  this.name = name;
+}
+const p = new Person("Asha");
+console.log(p.name);               // "Asha"
+
+const PersonArrow = (name) => {
+  this.name = name;
+};
+new PersonArrow("Asha");           // TypeError: PersonArrow is not a constructor
+```
 
 ---
 
