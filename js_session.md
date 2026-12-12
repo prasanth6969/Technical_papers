@@ -23,13 +23,26 @@ const add = (a, b) => a + b;
 ### The `this` difference
 
 ```javascript
-const user = {
-  name: "John",
-  regular() { return this.name; },   // "John"
-  arrow: () => this.name,            // undefined (this is NOT user)
+const calculator = {
+  a: 10,
+  sum() {
+    console.log(this.a); // Outputs: 10
+  }
 };
+calculator.sum();
+
 ```
-u
+```
+const calculator = {
+  a: 10,
+  sum: () => {
+    console.log(this.a); // Outputs: undefined
+  }
+};
+
+calculator.sum();
+
+```
 
 ---
 
